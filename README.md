@@ -24,3 +24,5 @@ How do we know a browser agent completed a task, a benchmark measured what it cl
 I use AI extensively in implementation, analysis, and documentation. I distinguish AI-executed checks from personal manual work, and document verification scope, evidence, and limitations in the relevant repositories.
 
 **Open to collaboration on AI evaluation, developer tools, and research software.**
+
+Email me at [j67089430@gmail.com](mailto:j67089430@gmail.com).
