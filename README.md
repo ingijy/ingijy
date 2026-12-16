@@ -11,6 +11,11 @@ How do we know a browser agent completed a task, a benchmark measured what it cl
 | [Wheel Deps Diff](https://github.com/ingijy/wheel-deps-diff) | Compares dependency metadata across platform wheels from one release to identify potential universal-lock inconsistencies. |
 | [FieldWeave](https://github.com/ingijy/reproducibility-portfolio/tree/main/projects/fieldweave) | A local-first reporting QA tool. [v0.6.0](https://github.com/ingijy/reproducibility-portfolio/pull/5) adds source-cited numeric subset checks with Decimal arithmetic; semantic matching and product-market fit remain unvalidated. |
 
+## Independent products
+
+- [Ownsteps](https://github.com/ingijy/ownsteps) — a Chrome extension that turns browser workflows into editable step-by-step guides with screenshots. [Website](https://ingijy.com/ownsteps/).
+- [Ownchats](https://github.com/ingijy/ownchats) — a Chrome extension that exports ChatGPT and Claude conversations to Word, PDF, Markdown, or HTML locally, with a message-count receipt. [Website](https://ingijy.com/ownchats/).
+
 ## Open-source contributions
 
 - **playwright-advanced-har** — opt-in round-robin selection among tied HAR matches and improved matching for identical nonempty POST bodies. [PR #143](https://github.com/NoamGaash/playwright-advanced-har/pull/143) · [PR #144](https://github.com/NoamGaash/playwright-advanced-har/pull/144) · included in [v1.5.0](https://github.com/NoamGaash/playwright-advanced-har/releases/tag/v1.5.0).
