@@ -2,6 +2,10 @@
 
 How do we know a browser agent completed a task, a benchmark measured what it claims, or a Python release is consistent across platforms? I build developer tools and reproducible tests to check those claims in AI evaluation, software testing, and research.
 
+## Research map
+
+See the [repository ecosystem review](https://github.com/ingijy/reproducibility-portfolio/blob/docs/repository-ecosystem-review-20261216/docs/REPOSITORY_ECOSYSTEM_REVIEW.md) for project roles, evidence standards, maturity boundaries, and prioritized next steps.
+
 ## Selected projects
 
 | Project | What it does |
