@@ -1,6 +1,6 @@
 # Anatole Zhou
 
-I work on AI agent evaluation, software testing, developer tools, and reproducible research in Hangzhou, China.
+How do we know a browser agent completed a task, a benchmark measured what it claims, or a Python release is consistent across platforms? I build developer tools and reproducible tests to check those claims in AI evaluation, software testing, and research.
 
 ## Selected projects
 
@@ -9,7 +9,7 @@ I work on AI agent evaluation, software testing, developer tools, and reproducib
 | [Browser Agent Eval](https://github.com/ingijy/browser-agent-eval) | Evaluates whether a browser agent actually leaves a simulated shopping task in the requested final state, using an independent verifier. |
 | [HAR Replay Check](https://github.com/ingijy/har-replay-check) | An offline preflight tool for detecting response-selection and incomplete-recording risks in Playwright HAR fixtures. |
 | [Wheel Deps Diff](https://github.com/ingijy/wheel-deps-diff) | Compares dependency metadata across platform wheels from one release to identify potential universal-lock inconsistencies. |
-| [FieldWeave](https://github.com/ingijy/reproducibility-portfolio/tree/main/projects/fieldweave) | An AI-assisted, local-first prototype for evidence-linked reporting-form crosswalk quality assurance. Semantic matching and product-market fit are not yet validated. |
+| [FieldWeave](https://github.com/ingijy/reproducibility-portfolio/tree/main/projects/fieldweave) | A local-first reporting QA tool. [v0.6.0](https://github.com/ingijy/reproducibility-portfolio/pull/5) adds source-cited numeric subset checks with Decimal arithmetic; semantic matching and product-market fit remain unvalidated. |
 
 ## Open-source contributions
 
