@@ -23,3 +23,5 @@ How do we know a browser agent actually completed a task? I work on AI agent eva
 I use AI extensively in development and research. Project documentation and the [evidence register](https://github.com/ingijy/reproducibility-portfolio/blob/main/EVIDENCE.md) describe methods, verification, and limitations.
 
 **Open to collaboration on AI evaluation, developer tools, and research software.**
+
+Email me at [j67089430@gmail.com](mailto:j67089430@gmail.com).
