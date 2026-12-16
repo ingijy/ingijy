@@ -1,18 +1,25 @@
 # Anatole Zhou
 
-I am a second-year undergraduate at **Zhejiang University of Science and Technology (ZUST)**. My interests are software testing, reproducibility, and research software that other people can inspect and run.
+How do we know a browser agent actually completed a task? I work on AI agent evaluation, software testing, and reproducible research in Hangzhou, China.
 
-My [reproducibility portfolio](https://github.com/ingijy/reproducibility-portfolio) connects public contributions to upstream decisions, executable checks, and a bounded research-data study.
+## Selected projects
 
-## Selected work
+| Project | What it checks |
+| --- | --- |
+| [Browser Agent Eval](https://github.com/ingijy/browser-agent-eval) | Did a shopping agent leave the cart in the requested state? An independent verifier checks the result. |
+| [HAR Replay Check](https://github.com/ingijy/har-replay-check) | Could Playwright replay the wrong recorded response? Inspect a HAR file offline before running tests. |
+| [Wheel Deps Diff](https://github.com/ingijy/wheel-deps-diff) | Do Python wheels from the same release declare different dependencies? Compare them before publishing. |
 
-- **HAR replay behavior:** [playwright-advanced-har #143](https://github.com/NoamGaash/playwright-advanced-har/pull/143) adds opt-in round-robin replay for tied matches. [#144](https://github.com/NoamGaash/playwright-advanced-har/pull/144) handles identical nonempty POST bodies before JSON parsing. Maintainers merged both and included them in [v1.5.0](https://github.com/NoamGaash/playwright-advanced-har/releases/tag/v1.5.0).
-- **Failure diagnostics:** [pywrkr #401](https://github.com/kurok/pywrkr/pull/401), released in [v3.0.0](https://github.com/kurok/pywrkr/releases/tag/v3.0.0), explains skipped unsupported URLs during HAR processing.
-- **An inspectable tool:** [HAR Replay Check](https://github.com/ingijy/har-replay-check) analyzes HAR files offline for modeled replay risks, with examples and public CI.
-- **Research reproducibility:** the [Python property-based testing study](https://github.com/ingijy/reproducibility-portfolio/tree/main/studies/python-pbt) checks four published numerical summaries from pinned public measurements, examines project sensitivity, and provides a [reviewer-style report](https://github.com/ingijy/reproducibility-portfolio/blob/main/studies/python-pbt/REPORT.md) and [cross-platform verification](https://github.com/ingijy/reproducibility-portfolio/actions/workflows/reproduce.yml).
+## Open source contributions
 
-## How to read the evidence
+- **playwright-advanced-har** added opt-in round-robin replay for tied matches and improved matching for identical POST bodies. [#143](https://github.com/NoamGaash/playwright-advanced-har/pull/143) · [#144](https://github.com/NoamGaash/playwright-advanced-har/pull/144) · [Released in v1.5.0](https://github.com/NoamGaash/playwright-advanced-har/releases/tag/v1.5.0)
+- **pywrkr** now explains why unsupported URLs were skipped during HAR processing. [#401](https://github.com/kurok/pywrkr/pull/401) · [Released in v3.0.0](https://github.com/kurok/pywrkr/releases/tag/v3.0.0)
 
-Implementation, analysis, and documentation use substantial AI assistance. Runs labeled AI-executed or automated were performed by assistants or CI, not as my personal manual reproductions. Upstream adoption establishes acceptance of particular changes; tests establish behavior within their recorded scope.
+## Research
 
-The [evidence register](https://github.com/ingijy/reproducibility-portfolio/blob/main/EVIDENCE.md) records sources and limits. My aim is a useful, checkable body of work with clear provenance.
+- [Reproducibility Portfolio](https://github.com/ingijy/reproducibility-portfolio) — Rechecking published results and exploring how project selection affects conclusions in a [Python testing study](https://github.com/ingijy/reproducibility-portfolio/tree/main/studies/python-pbt).
+- [VWC Research](https://github.com/ingijy/vwc-research) — AI-driven graph theory research with computational certificates and Lean proofs.
+
+I use AI extensively in development and research. Project documentation and the [evidence register](https://github.com/ingijy/reproducibility-portfolio/blob/main/EVIDENCE.md) describe methods, verification, and limitations.
+
+**Open to collaboration on AI evaluation, developer tools, and research software.**
