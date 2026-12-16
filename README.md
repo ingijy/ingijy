@@ -4,7 +4,7 @@ How do we know a browser agent completed a task, a benchmark measured what it cl
 
 ## Research map
 
-See the [repository ecosystem review](https://github.com/ingijy/reproducibility-portfolio/blob/docs/repository-ecosystem-review-20261216/docs/REPOSITORY_ECOSYSTEM_REVIEW.md) for project roles, evidence standards, maturity boundaries, and prioritized next steps.
+See the [repository ecosystem review](https://github.com/ingijy/reproducibility-portfolio/blob/main/docs/REPOSITORY_ECOSYSTEM_REVIEW.md) for project roles, evidence standards, maturity boundaries, and prioritized next steps.
 
 ## Selected projects
 
